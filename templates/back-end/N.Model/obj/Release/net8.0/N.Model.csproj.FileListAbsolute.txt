@@ -1,0 +1,15 @@
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\bin\Release\net8.0\N.Model.deps.json
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\bin\Release\net8.0\N.Model.runtimeconfig.json
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\bin\Release\net8.0\N.Model.dll
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\bin\Release\net8.0\N.Model.pdb
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\obj\Release\net8.0\N.Model.csproj.AssemblyReference.cache
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\obj\Release\net8.0\N.Model.GeneratedMSBuildEditorConfig.editorconfig
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\obj\Release\net8.0\N.Model.AssemblyInfoInputs.cache
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\obj\Release\net8.0\N.Model.AssemblyInfo.cs
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\obj\Release\net8.0\N.Model.csproj.CoreCompileInputs.cache
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\obj\Release\net8.0\N.Model.sourcelink.json
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\obj\Release\net8.0\N.Model.dll
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\obj\Release\net8.0\refint\N.Model.dll
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\obj\Release\net8.0\N.Model.pdb
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\obj\Release\net8.0\N.Model.genruntimeconfig.cache
+D:\HoangLam\MMO\ShopAccKhiemTran\BE\N.Model\obj\Release\net8.0\ref\N.Model.dll
